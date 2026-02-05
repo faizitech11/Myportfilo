@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Library Management System",
+    "description": "Full-stack web app to manage books, users, and transactions. Includes search, issue/return tracking, and analytics dashboard.",
+    "tech": "React, Node.js, MongoDB, Express",
+    "link": "#"
+  },
+  {
+    "title": "Car Game (2D)",
+    "description": "Interactive 2D driving game built with HTML Canvas. Real-time scoring, collision detection, and levels.",
+    "tech": "HTML5, JavaScript, Canvas API",
+    "link": "#"
+  },
+  {
+    "title": "AI Phishing Website Detection",
+    "description": "Machine learning model to detect phishing URLs using HTML analysis and heuristic rules.",
+    "tech": "Python, Flask, Scikit-learn",
+    "link": "#"
+  },
+  {
+    "title": "AI Student Engagement System",
+    "description": "Tracks student attention during lectures using camera and ML to boost learning analytics.",
+    "tech": "Python, OpenCV, TensorFlow",
+    "link": "#"
+  },
+  {
+    "title": "Secure Cryptocurrency Wallet (FYP)",
+    "description": "Desktop wallet app with AES-encrypted keys, blockchain integration, and real-time balance tracking.",
+    "tech": "Electron, Web3.js, Node.js",
+    "link": "#"
+  },
+  {
+    "title": "Utilities & Tools Collection",
+    "description": "CLI and web tools like converter, task tracker, and notes app — designed to show problem-solving in various domains.",
+    "tech": "Python, Node.js",
+    "link": "#"
+  }
+]
